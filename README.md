@@ -5,7 +5,7 @@ tizim misolni bosqichlarga bo'ladi, har bosqichda javob kutadi, "Topa olmadim"
 bosilganda yordamni asta-sekin kuchaytiradi va o'quvchining qaysi bilimi
 yetishmasligini aniqlaydi.
 
-Batafsil: [docs/SPEC.md](docs/SPEC.md)
+Batafsil: [docs/SPEC.md](docs/SPEC.md) (kelishuv) va [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) (loyiha mantig'i)
 
 ## Tuzilma
 
